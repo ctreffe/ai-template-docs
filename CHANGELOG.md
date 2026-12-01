@@ -4,6 +4,9 @@ All notable changes to this template will be documented in this file.
 
 ## [Unreleased]
 
+- Clarify that requested writes of approved files to an approved sync folder
+  require no control word or repeat confirmation.
+
 - Add explicit `refine-text` for draft or passage refinement in numbered rounds,
   with a complete revised proposal on explicit request.
 
