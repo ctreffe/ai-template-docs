@@ -78,3 +78,6 @@ yarn-error.log*
 
 # Device-local tool inventory or pointer
 /TOOLS.local.md
+
+# Device-local session source scope and ownership record
+/session.local.json

@@ -214,6 +214,7 @@ read only a matching detail section when needed.
 | [`start-project`](.agents/skills/start-project/SKILL.md) | Explicit | Initialize a new, uninitialized derived project from the retained setup guidance. |
 | [`review-project`](.agents/skills/review-project/SKILL.md) | Explicit | Produce a comprehensive neutral inventory of project state and evidence gaps. |
 | [`manage-external-storage`](.agents/skills/manage-external-storage/SKILL.md) | Explicit | Set up optional external storage, connect a host or check selected local files. |
+| [`update-session`](.agents/skills/update-session/SKILL.md) | Explicit | Refresh an approved one-way session copy of current working-tree sources on demand. |
 | [`manage-restricted-storage`](.agents/skills/manage-restricted-storage/SKILL.md) | Explicit | Configure or roll back the project’s closed-folder profile and confirm its scope after a Desktop restart. |
 | [`sync-template`](.agents/skills/sync-template/SKILL.md) | Explicit | Compare a derived project with its verified source template and adopt selected updates while preserving project adaptations. |
 | [`check-consistency`](.agents/skills/check-consistency/SKILL.md) | Explicit | Diagnose internal contradictions between intent, roadmap, decisions, content and documentation; develop bounded options. |
@@ -243,9 +244,9 @@ selection. The normal lean initialization path remains available.
 Place newly received screenshots, exports, logs, tickets, reference documents and other external files in `input/intake/` before deciding how they may be used. Record safe metadata, provenance and classification in `input/CATALOG.md`; use the ignored `input/CATALOG.local.md` when filenames, paths or details are themselves sensitive.
 
 Catalog unchanged external services, datasets and URLs even when their content
-remains outside the repository. Use stable public URLs directly and resolve
-logical private or device-specific locations through ignored
-`input/PATHS.local.md`.
+remains outside the repository. Use stable public URLs directly.
+Map the ordinary sync root in ignored `storage.local.json`. Reserve
+`input/PATHS.local.md` for independent sources.
 
 - **`input/intake/`** is the ignored arrival area for unclassified files. Presence never authorizes assistant access.
 - **`input/restricted/`** is ignored and reserved for files that only the maintainer, or explicitly approved local checks, may inspect.
@@ -288,9 +289,8 @@ maintained binary documentation material.
 Register each retained file in `materials/CATALOG.md` with its purpose,
 transformation and `Based on` provenance. Use ignored `materials/local/` for
 **`local`** files, `materials/versioned/` for **`versioned`** files, and a
-stable logical catalog location for **`external`** files. Resolve external
-locations per machine in ignored `materials/PATHS.local.md`, copied from
-`materials/PATHS.local.example.md`.
+stable logical catalog location for **`external`** files. Use ignored `storage.local.json` for sync
+and `materials/PATHS.local.md` for independent sources.
 
 Assistant access does not authorize Git versioning or publication. Move
 accepted textual content to `docs/`; move reviewed binary documentation

@@ -24,7 +24,7 @@ deliberately. It covers `intake/`, `restricted/` and `temp/restricted/`.
 
 Use `CATALOG.md` for safe metadata about files and unchanged external services,
 datasets or URLs, and ignored `CATALOG.local.md` for sensitive local details.
-Resolve logical external locations through ignored `PATHS.local.md`. Assistant access, Git
+Resolve independent sources through ignored `PATHS.local.md`. Assistant access, Git
 versioning and publication remain separate maintainer decisions.
 
 An approved external file may later become maintained documentation content.
@@ -36,6 +36,6 @@ files remain under `review/`. Record the transition in the catalog.
 ## Ordinary synchronized root
 
 Use repository-root storage.local.json for the ordinary external project area;
-input/materials PATHS.local.md files are for independent sources or explicit legacy
-migration only. Preserve domain overrides and existing access/provider limits.
+reserve input/materials PATHS.local.md for independent sources.
+Preserve domain overrides and existing access and provider limits.
 See SYNCHRONIZED_STORAGE.md at the repository root.
